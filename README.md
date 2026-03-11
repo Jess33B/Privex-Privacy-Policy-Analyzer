@@ -4,18 +4,18 @@ A comprehensive Chrome extension and dashboard system that automatically detects
 
 ## Features
 
-### 🔍 Automatic Detection
+###  Automatic Detection
 - **Cookie Banner Detection**: Automatically detects cookie consent banners on websites
 - **Privacy Policy Scraping**: Automatically finds and analyzes privacy policies
 - **Real-time Monitoring**: Continuously monitors websites as you browse
 
-### 📊 Comprehensive Dashboard
+###  Comprehensive Dashboard
 - **Risk Analysis**: Visual dashboard showing risk levels across sites
 - **Data Collection Tracking**: Tracks what data each site collects
 - **Third-party Sharing**: Monitors data sharing with third parties
 - **Historical Data**: Maintains history of analyzed sites
 
-### 🧠 RAG-Enhanced Analysis
+###  RAG-Enhanced Analysis
 - **Contextual Understanding**: Uses Retrieval-Augmented Generation for better analysis
 - **Regulatory Compliance**: Checks GDPR and CCPA compliance
 - **Semantic Search**: Finds similar privacy policies and patterns
@@ -229,18 +229,3 @@ app.run(debug=True, port=5000)
 3. Make your changes
 4. Test thoroughly
 5. Submit a pull request
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## Support
-
-For issues and questions:
-1. Check the troubleshooting section
-2. Review the API documentation
-3. Create an issue in the repository
-
----
-
-**Note**: This tool is designed for educational and awareness purposes. Always consult legal professionals for compliance advice.
