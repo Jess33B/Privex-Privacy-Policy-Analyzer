@@ -249,7 +249,7 @@ PURPOSES = [
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 ### Backend Stack
 | Technology | Purpose | Implementation |
